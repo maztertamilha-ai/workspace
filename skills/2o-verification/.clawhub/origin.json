@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "registry": "https://clawhub.ai",
+  "slug": "2o-verification",
+  "ownerHandle": "russellshen1992",
+  "installedAt": 1797172536787,
+  "artifact": {
+    "kind": "archive",
+    "sha256": "6f3335e78459c25c113f300ea6c51bdc1607fc22f2dbfdb5dae23ed0f7bdb655",
+    "integrity": "sha256-bzM154RZwlwRPzAOpsUb3BYH/CLy2/212uI+0Pe9tlU="
+  },
+  "skillFile": {
+    "path": "SKILL.md",
+    "sha256": "4674108cb6fb042fadb87d08debeaca86f38c88e48133f498e74433b3ff80d79"
+  },
+  "fileTreeSha256": "sha256:c170bb3df0d749a6a07d6f028eab3fb1d16230058823a92eef15f8f8b2d49c6c",
+  "installedVersion": "1.0.0"
+}

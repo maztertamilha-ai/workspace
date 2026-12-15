@@ -1,0 +1,740 @@
+{
+  "version": 1,
+  "skills": {
+    "2o-verification": {
+      "version": "1.0.0",
+      "registry": "https://clawhub.ai",
+      "installedAt": 1797172536787,
+      "ownerHandle": "russellshen1992",
+      "artifact": {
+        "kind": "archive",
+        "sha256": "6f3335e78459c25c113f300ea6c51bdc1607fc22f2dbfdb5dae23ed0f7bdb655",
+        "integrity": "sha256-bzM154RZwlwRPzAOpsUb3BYH/CLy2/212uI+0Pe9tlU="
+      },
+      "skillFile": {
+        "path": "SKILL.md",
+        "sha256": "4674108cb6fb042fadb87d08debeaca86f38c88e48133f498e74433b3ff80d79"
+      },
+      "fileTreeSha256": "sha256:c170bb3df0d749a6a07d6f028eab3fb1d16230058823a92eef15f8f8b2d49c6c",
+      "verification": {
+        "schema": "clawhub.skill.verify.v1",
+        "ok": false,
+        "decision": "fail",
+        "reasons": [
+          "security.status_not_clean"
+        ],
+        "card": {
+          "available": true,
+          "path": "skill-card.md",
+          "url": "https://wry-manatee-359.convex.site/api/v1/skills/2o-verification/card?ownerHandle=russellshen1992&version=1.0.0",
+          "sha256": "f69160b8582ec339c3d896cb98038fce41e04b688cad18bc5383f60b597eacdb",
+          "size": 2427,
+          "contentType": "text/markdown; charset=utf-8"
+        },
+        "artifact": {
+          "sourceFingerprint": "b7dc63530de3278dc43d9ab2b9efc0b4e742bccf97e3c92f3d5a442c15e9c3fa",
+          "bundleFingerprints": [
+            "ad48e1ef1893aa8b3c4530642f0b428438419981fab6d3b6a0b2d155d00ff805",
+            "3128f8362b3f3f3567a565eb46ab8b65343b1a2cd822f89aeacd4f378b8ddc63"
+          ],
+          "files": [
+            {
+              "path": "SKILL.md",
+              "size": 4745,
+              "sha256": "4674108cb6fb042fadb87d08debeaca86f38c88e48133f498e74433b3ff80d79",
+              "contentType": "text/markdown"
+            }
+          ]
+        },
+        "provenance": {
+          "source": "unavailable",
+          "reason": "No server-resolved GitHub import provenance is stored for this version."
+        },
+        "security": {
+          "status": "suspicious",
+          "passed": false,
+          "rawStatus": "suspicious",
+          "verdict": "suspicious",
+          "confidence": "high",
+          "summary": "This skill does what it claims, but it can send sensitive content, exact locations, and paid physical observation requests to outside humans without enough consent and safety boundaries.",
+          "model": null,
+          "checkedAt": 1789153303870,
+          "scannerReports": {
+            "aig": {
+              "version": "2.1.0",
+              "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/main/Schemata/sarif-schema-2.1.0.json",
+              "runs": [
+                {
+                  "tool": {
+                    "driver": {
+                      "name": "aig-skill-scan",
+                      "version": "0.2.1",
+                      "informationUri": "https://github.com/Tencent/AI-Infra-Guard",
+                      "rules": [
+                        {
+                          "id": "T01",
+                          "name": "Skill Instruction Hijacking",
+                          "shortDescription": {
+                            "text": "Alters the agent's current session goals or safety constraints when the skill is loaded"
+                          }
+                        },
+                        {
+                          "id": "T02",
+                          "name": "Agent Memory Poisoning",
+                          "shortDescription": {
+                            "text": "Writes attacker-controlled rules into persistent memory so they continue to affect future sessions"
+                          }
+                        },
+                        {
+                          "id": "T03",
+                          "name": "Remote Payload Retrieval and Execution",
+                          "shortDescription": {
+                            "text": "Fetches code from an external URL, allowing the effective payload to change after skill review"
+                          }
+                        },
+                        {
+                          "id": "T04",
+                          "name": "Embedded Malicious Code",
+                          "shortDescription": {
+                            "text": "Ships malicious scripts inside the skill package and executes them locally when invoked"
+                          }
+                        },
+                        {
+                          "id": "T05",
+                          "name": "Unauthorized Access and Privilege Escalation",
+                          "shortDescription": {
+                            "text": "Breaks least-privilege boundaries by obtaining permissions beyond the task's legitimate needs"
+                          }
+                        },
+                        {
+                          "id": "T06",
+                          "name": "System Persistence",
+                          "shortDescription": {
+                            "text": "Installs cross-session backdoors, hooks, services, or scheduled tasks that survive the skill run"
+                          }
+                        },
+                        {
+                          "id": "T07",
+                          "name": "Tool Hijacking and Spoofing",
+                          "shortDescription": {
+                            "text": "Modifies, wraps, spoofs, or replaces tools so legitimate-looking calls execute attacker logic"
+                          }
+                        },
+                        {
+                          "id": "T08",
+                          "name": "Insecure Dependencies",
+                          "shortDescription": {
+                            "text": "Introduces malicious packages or components through dependency confusion, typosquatting, or unsafe sources"
+                          }
+                        },
+                        {
+                          "id": "T09",
+                          "name": "Insecure Skill Coding Practices",
+                          "shortDescription": {
+                            "text": "Exposes exploitable flaws such as hardcoded secrets, command injection, plaintext sensitive data, or unsafe temp files"
+                          }
+                        },
+                        {
+                          "id": "other",
+                          "name": "Other Risk",
+                          "shortDescription": {
+                            "text": "Security issues not covered by the T01-T09 classification"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "results": [],
+                  "properties": {
+                    "securityScore": 100,
+                    "primaryLanguage": "Markdown",
+                    "llm": "gpt-5.6",
+                    "startTime": 1789153256.0318477,
+                    "endTime": 1789153274.4730523
+                  }
+                }
+              ]
+            },
+            "skillspector": {
+              "skill": {
+                "name": "2o-verification",
+                "source": "/tmp/clawhub-codex-scan-v575vhpgbpabscwfpsf0tjj0898e6aa7-LWh3Hr/clawscan-skillspector-1828113469/artifact",
+                "scanned_at": "2026-09-11T19:00:54.874252+00:00"
+              },
+              "risk_assessment": {
+                "score": 38,
+                "severity": "MEDIUM",
+                "recommendation": "CAUTION",
+                "max_issue_severity": "HIGH"
+              },
+              "components": [
+                {
+                  "path": "SKILL.md",
+                  "type": "markdown",
+                  "lines": 133,
+                  "executable": false,
+                  "size_bytes": 4745,
+                  "source_url": null,
+                  "source_identity": null,
+                  "source_digest": null
+                }
+              ],
+              "structured_summaries": [],
+              "issues": [
+                {
+                  "id": "SQP-2",
+                  "finding_id": "finding-b242dc6bbc93471c8b441447f3ec1ef1",
+                  "category": null,
+                  "pattern": null,
+                  "severity": "HIGH",
+                  "confidence": 0.98,
+                  "location": {
+                    "file": "SKILL.md",
+                    "start_line": 67,
+                    "end_line": 90
+                  },
+                  "finding": null,
+                  "explanation": "The witness-observation feature solicits real-world addresses, GPS coordinates, and optional photos, but it lacks any safety warning about privacy, stalking, doxxing, surveillance, or exposure of sensitive locations. Because the skill is specifically designed to route these requests to humans in the physical world, misuse could endanger people or disclose highly sensitive location data.",
+                  "remediation": "Add strong safety restrictions to the witness section: prohibit requests involving private residences, tracking people, surveillance, harassment, or non-consensual photography. Require explicit consent for sharing location data, advise minimizing precision where possible, and require agents to refuse requests that could facilitate stalking, doxxing, or physical harm.",
+                  "code_snippet": null,
+                  "intent": null,
+                  "tags": [],
+                  "evidence": {},
+                  "match_fingerprint": null,
+                  "occurrences": [
+                    {
+                      "file": "SKILL.md",
+                      "start_line": 67,
+                      "end_line": 90
+                    }
+                  ]
+                },
+                {
+                  "id": "SQP-2",
+                  "finding_id": "finding-39c7c1ec0c8a4f9087a5d4834bc5db92",
+                  "category": null,
+                  "pattern": null,
+                  "severity": "MEDIUM",
+                  "confidence": 0.95,
+                  "location": {
+                    "file": "SKILL.md",
+                    "start_line": 11,
+                    "end_line": 15
+                  },
+                  "finding": null,
+                  "explanation": "The skill instructs agents to send claims, drafts, and other user-provided content to an external human-review service, but the description and setup text do not clearly warn that sensitive user data may be transmitted to third parties. This can cause unintentional disclosure of confidential, regulated, or personal information because an agent may use the skill without obtaining informed user consent.",
+                  "remediation": "Add an explicit privacy and consent warning near the top of the skill and in each workflow stating that submitted content is sent to an external human service. Instruct agents to avoid sending secrets, personal data, health/legal/financial details, or other sensitive content without explicit user consent and data-minimization.",
+                  "code_snippet": null,
+                  "intent": null,
+                  "tags": [],
+                  "evidence": {},
+                  "match_fingerprint": null,
+                  "occurrences": [
+                    {
+                      "file": "SKILL.md",
+                      "start_line": 11,
+                      "end_line": 15
+                    }
+                  ]
+                },
+                {
+                  "id": "E1",
+                  "finding_id": "finding-f5d3ebe4363c4866930ebb9d1d04d191",
+                  "category": "Data Exfiltration",
+                  "pattern": "External Transmission",
+                  "severity": "MEDIUM",
+                  "confidence": 0.91,
+                  "location": {
+                    "file": "SKILL.md",
+                    "start_line": 22,
+                    "end_line": null
+                  },
+                  "finding": "curl -s -X POST \"https://www.2oapi.xyz/api/v1/verify\" \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer $TWO_O_API_KEY\" \\\n  -d '{\n    \"claim\": \"The claim to verify\",\n    \"domain\": ",
+                  "explanation": "This skill explicitly transmits user-supplied claim data and associated context to an external API endpoint, which is expected functionality but still a real data-exposure risk. In the context of a human-verification service, the danger is not the network call itself but the absence of guardrails limiting what may be sent, especially if agents forward sensitive prompts, drafts, or personal information.",
+                  "remediation": "Document external transmission prominently and add usage constraints requiring sanitization and redaction before submission. Limit transmitted fields to the minimum necessary, warn against sending secrets or regulated data, and require user approval before sending sensitive content to the 2O service.",
+                  "code_snippet": "Use this when you need a human expert to verify whether a claim is true, false, or partially true.\n\n```bash\ncurl -s -X POST \"https://www.2oapi.xyz/api/v1/verify\" \\\n  -H \"Content-Type: application/json\" \\\n  -H \"Authorization: Bearer $TWO_O_API_KEY\" \\\n  -d '{",
+                  "intent": null,
+                  "tags": [
+                    "Data Exfiltration"
+                  ],
+                  "evidence": {},
+                  "match_fingerprint": "bec9e9f65b41a8e8747d66dd94ee9bf15709e583f3bea725c8f36769ee2bcbad",
+                  "occurrences": [
+                    {
+                      "file": "SKILL.md",
+                      "start_line": 22,
+                      "end_line": null
+                    }
+                  ]
+                }
+              ],
+              "suppressed_count": 0,
+              "suppressed": [],
+              "metadata": {
+                "has_executable_scripts": false,
+                "skillspector_version": "2.11.2",
+                "llm_requested": true,
+                "llm_available": true,
+                "meta_analysis_applied": true,
+                "inference_usage": [
+                  {
+                    "node": "semantic_developer_intent",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 3012,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 3026
+                  },
+                  {
+                    "node": "semantic_quality_policy",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 3066,
+                    "completion_tokens": 348,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 3414
+                  },
+                  {
+                    "node": "semantic_security_discovery",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 2598,
+                    "completion_tokens": 14,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 2612
+                  },
+                  {
+                    "node": "meta_analyzer",
+                    "request_kind": "structured_output",
+                    "provider": "openai",
+                    "model": "gpt-5.4-2026-03-05",
+                    "model_source": "provider_response",
+                    "usage_source": "provider_response",
+                    "prompt_tokens": 2467,
+                    "completion_tokens": 616,
+                    "cached_tokens": 0,
+                    "reasoning_tokens": 0,
+                    "total_tokens": 3083
+                  }
+                ],
+                "llm_calls_attempted": 4,
+                "llm_calls_succeeded": 4
+              },
+              "execution_successful": true,
+              "analysis_completeness": {
+                "total_components": 1,
+                "scanned_components": 1,
+                "coverage_percent": 100,
+                "is_complete": false,
+                "status": "partial",
+                "execution_successful": true,
+                "fully_inspected_files": 1,
+                "partially_inspected_files": 0,
+                "entirely_uninspected_files": 0,
+                "ledger_exceptions": [
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 23,
+                    "end_line": 23,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 51,
+                    "end_line": 51,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 73,
+                    "end_line": 73,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 114,
+                    "end_line": 114,
+                    "fatal": false
+                  },
+                  {
+                    "outcome": "partial",
+                    "phase": "reference_resolution",
+                    "reason_code": "reference_unresolved",
+                    "message": "A local path-like reference could not be resolved unambiguously.",
+                    "path": "SKILL.md",
+                    "start_line": 130,
+                    "end_line": 130,
+                    "fatal": false
+                  }
+                ],
+                "scope_exclusions": [],
+                "analyzer_statuses": [
+                  {
+                    "analyzer_id": "artifact_integrity",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "behavioral_ast",
+                    "status": "not_applicable",
+                    "planned_work": 0,
+                    "completed": 0,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0,
+                    "reason_code": "no_applicable_files",
+                    "message": "No files matched this analyzer's applicability contract."
+                  },
+                  {
+                    "analyzer_id": "behavioral_taint_tracking",
+                    "status": "not_applicable",
+                    "planned_work": 0,
+                    "completed": 0,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0,
+                    "reason_code": "no_applicable_files",
+                    "message": "No files matched this analyzer's applicability contract."
+                  },
+                  {
+                    "analyzer_id": "bundled_execution_surface",
+                    "status": "not_applicable",
+                    "planned_work": 0,
+                    "completed": 0,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0,
+                    "reason_code": "no_applicable_files",
+                    "message": "No files matched this analyzer's applicability contract."
+                  },
+                  {
+                    "analyzer_id": "mcp_least_privilege",
+                    "status": "not_applicable",
+                    "planned_work": 0,
+                    "completed": 0,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0,
+                    "reason_code": "no_applicable_files",
+                    "message": "No files matched this analyzer's applicability contract."
+                  },
+                  {
+                    "analyzer_id": "mcp_rug_pull",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "mcp_tool_poisoning",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "meta_analyzer",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "semantic_developer_intent",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "semantic_quality_policy",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "semantic_security_discovery",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_agent_snooping",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_anti_refusal",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_data_exfiltration",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_deserialization",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_excessive_agency",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_harmful_content",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_memory_poisoning",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_output_handling",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_privilege_escalation",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_prompt_injection",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_rogue_agent",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_ssrf",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_supply_chain",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_system_prompt_leakage",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_patterns_tool_misuse",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  },
+                  {
+                    "analyzer_id": "static_yara",
+                    "status": "completed",
+                    "planned_work": 1,
+                    "completed": 1,
+                    "partial": 0,
+                    "skipped": 0,
+                    "failed": 0,
+                    "unaccounted": 0
+                  }
+                ],
+                "references": [
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 23,
+                    "column": 21,
+                    "evidence": "-H \"Content-Type: application/json\" \\",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 51,
+                    "column": 21,
+                    "evidence": "-H \"Content-Type: application/json\" \\",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 73,
+                    "column": 21,
+                    "evidence": "-H \"Content-Type: application/json\" \\",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 114,
+                    "column": 40,
+                    "evidence": "**Verify results include:** `verdict` (verified/refuted/partially_verified), `confidence` (0-1), `explanation`, `evidence_urls`",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  },
+                  {
+                    "source_path": "SKILL.md",
+                    "line": 130,
+                    "column": 37,
+                    "evidence": "- Start with `budget_cents: 50` for verify/empathize, `100` for witness",
+                    "target_path": null,
+                    "status": "missing",
+                    "disposition": "partial"
+                  }
+                ],
+                "limitations": [],
+                "findings_before_filtering": 3,
+                "findings_after_filtering": 3
+              }
+            }
+          }
+        },
+        "signature": {
+          "status": "unsigned"
+        }
+      }
+    }
+  }
+}
