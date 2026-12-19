@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { logOut, useAuth } from "@/lib/authStore";
+import { logOut, useAuth } from "@/api/authStore";
 
 export default function AuthNav() {
   const { user, ready } = useAuth();

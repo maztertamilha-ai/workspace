@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { resendOtp, verifyOtp, type AuthUser } from "@/lib/authStore";
+import { resendOtp, verifyOtp, type AuthUser } from "@/api/authStore";
 
 interface VerifyOtpFormProps {
   email: string;
