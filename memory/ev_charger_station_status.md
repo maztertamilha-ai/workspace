@@ -3,6 +3,9 @@
 **Last updated:** 2026-12-19 04:45 UTC
 **Location:** `/data/home/.openclaw/workspace/ev_charger_station/`
 **Hackathon:** Zoho Developer Community Hackathon 2026 (plan: `memory/ev_hackathon_plan.md`)
+**Git:**
+- Standalone repo: https://github.com/maztertamilha-ai/ziacharger (public, branch `main`, initial commit `02457f5`)
+- Workspace repo: commit `4b38990` on `dev` (pushed to https://github.com/maztertamilha-ai/workspace)
 
 ## How to use this file
 
