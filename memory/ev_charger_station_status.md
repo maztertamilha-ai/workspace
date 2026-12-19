@@ -4,8 +4,9 @@
 **Location:** `/data/home/.openclaw/workspace/ev_charger_station/`
 **Hackathon:** Zoho Developer Community Hackathon 2026 (plan: `memory/ev_hackathon_plan.md`)
 **Git:**
-- Standalone repo: https://github.com/maztertamilha-ai/ziacharger (public, branch `main`, initial commit `02457f5`)
+- Standalone repo (intended): https://github.com/jesteen1/ziacharger — private, branch `main`, commit `4322a70` (on top of LICENSE `50d11fe`)
 - Workspace repo: commit `4b38990` on `dev` (pushed to https://github.com/maztertamilha-ai/workspace)
+- Note: `maztertamilha-ai/ziacharger` (public) was created before the existing repo was found — duplicate; pending Jesteen's decision to delete.
 
 ## How to use this file
 
